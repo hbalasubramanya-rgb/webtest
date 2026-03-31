@@ -44,8 +44,8 @@ type CelestrakRecord = {
   RA_OF_ASC_NODE: number;
   ARG_OF_PERICENTER: number;
   MEAN_ANOMALY: number;
-  EPHEMERIS_TYPE: number;
-  CLASSIFICATION_TYPE: string;
+  EPHEMERIS_TYPE: 0;
+  CLASSIFICATION_TYPE: "U" | "C";
   NORAD_CAT_ID: number;
   ELEMENT_SET_NO: number;
   REV_AT_EPOCH?: number;
